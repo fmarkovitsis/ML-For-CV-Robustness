@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "920a46c7f0df63e0",
@@ -189,8 +188,9 @@
   "active": "9ebdb6004c6d2b35",
   "lastOpenFiles": [
     "Temp stuff to be fixed on thesis.md",
-    "ML chap.md",
     "To be mentioned.md",
+    "thesis review disclaimers.md",
+    "ML chap.md",
     "DP and FE chap.md",
     "thesis-azim-solved.md",
     "shadows.md",

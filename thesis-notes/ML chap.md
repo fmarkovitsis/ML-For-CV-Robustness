@@ -154,11 +154,10 @@ talk about the whole optimizations cocktail and things that worked and things th
 
 show how predictive performance increased:
 
-- vanilla: $r^2 = 0.144504$ , $RelativeRMSE = 15.164009094238281\%$, $RMSE= 0.024518$
-- adamW: same as above
-- adamW + L2: $r^2 = 0.470946, RelativeRMSE = 11.924910545349121\%, RMSE=0.019281$
-- adamW + L2 + BN: $r^2 = 0.524674$ , $RelativeRMSE = 11.303187370300293\%$ , $RMSE=0.018275$
-- adamW + L2 + BN + SS: $r^2 = 0.809704$ , $RelativeRMSE = 7.1518778800964355\%$, $RMSE=0.011563$
+- Vanilla: $r^2 = 0.144504$ , $RelativeRMSE = 15.164009094238281\%$, $RMSE= 0.024518$
+- AdamW + WD: $r^2 = 0.470946, RelativeRMSE = 11.924910545349121\%, RMSE=0.019281$
+- AdamW + WD + BN: $r^2 = 0.524674$ , $RelativeRMSE = 11.303187370300293\%$ , $RMSE=0.018275$
+- AdamW + WD + BN + SS: $r^2 = 0.809704$ , $RelativeRMSE = 7.1518778800964355\%$, $RMSE=0.011563$
 
 Total parameters: 10,113
 Trainable parameters: 10,113

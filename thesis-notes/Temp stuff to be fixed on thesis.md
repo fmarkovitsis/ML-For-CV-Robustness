@@ -20,3 +20,5 @@
 	- x time on executio
 	- y time on data transfers
 - [ ] either mention in the dataset/model testing part the performance of the models in the shadows, or mention somewhere that, in the "shadows" section, there will be a comprehensive review of them. this is important to mention, because in many cases, combined datasets have greater success rate than notrees
+- [ ] probably add what does rmse, mse and r2 mean in the ml chap
+- [ ] explain why notrees-dl was selected as baseline

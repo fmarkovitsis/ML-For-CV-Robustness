@@ -462,7 +462,164 @@ overall, only illums could have been removed for the notrees datasets, but this 
 
 #### PCA 
 
-it sucks
+it sucks:
+
+(hls4ml-tutorial) philipm@PosedgeCLK:~/Desktop/ML-For-CV-Robustness/vibecoded-stuff$ python classicalML_pca_ablation.py \
+    --data-dir "/home/philipm/Desktop/ML-For-CV-Robustness/datasets" \
+    --output-dir "/home/philipm/Desktop/pca_results"
+   Dataset Component  Components retained  Explained variance  Explained variance ratio  Cumulative explained variance ratio  Cumulative explained variance (%)
+notrees-dl       PC1                    1            2.526467                  0.252646                             0.252646                          25.264588
+notrees-dl       PC2                    2            1.922435                  0.192243                             0.444889                          44.488876
+notrees-dl       PC3                    3            1.088711                  0.108871                             0.553759                          55.375947
+notrees-dl       PC4                    4            1.008200                  0.100820                             0.654579                          65.457911
+notrees-dl       PC5                    5            1.000021                  0.100002                             0.754581                          75.458087
+notrees-dl       PC6                    6            0.996867                  0.099686                             0.854267                          85.426721
+notrees-dl       PC7                    7            0.912459                  0.091246                             0.945513                          94.551285
+notrees-dl       PC8                    8            0.529800                  0.052980                             0.998493                          99.849267
+notrees-dl       PC9                    9            0.011689                  0.001169                             0.999662                          99.966156
+notrees-dl      PC10                   10            0.003384                  0.000338                             1.000000                          99.999994
+notrees-dl | et | stage 0 | 10 PCs
+  Relative RMSE: 7.7513% | R2: 0.77647 | Nodes: 2,273,032
+notrees-dl | xgb | stage 0 | 10 PCs
+  Relative RMSE: 6.6135% | R2: 0.83727 | Nodes: 3,118,906
+notrees-dl | lgbm | stage 0 | 10 PCs
+  Relative RMSE: 6.7295% | R2: 0.83151 | Nodes: 229,050
+notrees-dl | et | stage 1 | 9 PCs
+  Relative RMSE: 7.7287% | R2: 0.77777 | Nodes: 2,405,072
+notrees-dl | xgb | stage 1 | 9 PCs
+  Relative RMSE: 6.6153% | R2: 0.83718 | Nodes: 3,271,018
+notrees-dl | lgbm | stage 1 | 9 PCs
+  Relative RMSE: 6.7588% | R2: 0.83005 | Nodes: 229,050
+notrees-dl | et | stage 2 | 8 PCs
+  Relative RMSE: 11.7752% | R2: 0.48414 | Nodes: 2,414,462
+notrees-dl | xgb | stage 2 | 8 PCs
+  Relative RMSE: 9.3136% | R2: 0.67728 | Nodes: 3,367,098
+notrees-dl | lgbm | stage 2 | 8 PCs
+  Relative RMSE: 9.4963% | R2: 0.66450 | Nodes: 229,050
+notrees-dl | et | stage 3 | 7 PCs
+  Relative RMSE: 11.7773% | R2: 0.48396 | Nodes: 2,303,144
+notrees-dl | xgb | stage 3 | 7 PCs
+  Relative RMSE: 9.4225% | R2: 0.66969 | Nodes: 3,481,764
+notrees-dl | lgbm | stage 3 | 7 PCs
+  Relative RMSE: 9.5755% | R2: 0.65888 | Nodes: 229,050
+notrees-dl | et | stage 4 | 6 PCs
+  Relative RMSE: 12.2112% | R2: 0.44524 | Nodes: 2,334,498
+notrees-dl | xgb | stage 4 | 6 PCs
+  Relative RMSE: 10.2177% | R2: 0.61159 | Nodes: 3,519,526
+notrees-dl | lgbm | stage 4 | 6 PCs
+  Relative RMSE: 10.2823% | R2: 0.60666 | Nodes: 229,050
+notrees-dl | et | stage 5 | 5 PCs
+  Relative RMSE: 12.9311% | R2: 0.37790 | Nodes: 2,327,096
+notrees-dl | xgb | stage 5 | 5 PCs
+  Relative RMSE: 10.7386% | R2: 0.57098 | Nodes: 3,355,642
+notrees-dl | lgbm | stage 5 | 5 PCs
+  Relative RMSE: 11.0819% | R2: 0.54311 | Nodes: 229,050
+notrees-dl | et | stage 6 | 4 PCs
+  Relative RMSE: 14.3039% | R2: 0.23879 | Nodes: 2,166,498
+notrees-dl | xgb | stage 6 | 4 PCs
+  Relative RMSE: 14.4025% | R2: 0.22827 | Nodes: 2,271,288
+notrees-dl | lgbm | stage 6 | 4 PCs
+  Relative RMSE: 14.4887% | R2: 0.21901 | Nodes: 229,050
+   Dataset Component  Components retained  Explained variance  Explained variance ratio  Cumulative explained variance ratio  Cumulative explained variance (%)
+notrees-gt       PC1                    1            2.526467                  0.252646                             0.252646                          25.264588
+notrees-gt       PC2                    2            1.922435                  0.192243                             0.444889                          44.488876
+notrees-gt       PC3                    3            1.088711                  0.108871                             0.553759                          55.375947
+notrees-gt       PC4                    4            1.008200                  0.100820                             0.654579                          65.457911
+notrees-gt       PC5                    5            1.000021                  0.100002                             0.754581                          75.458087
+notrees-gt       PC6                    6            0.996867                  0.099686                             0.854267                          85.426721
+notrees-gt       PC7                    7            0.912459                  0.091246                             0.945513                          94.551285
+notrees-gt       PC8                    8            0.529800                  0.052980                             0.998493                          99.849267
+notrees-gt       PC9                    9            0.011689                  0.001169                             0.999662                          99.966156
+notrees-gt      PC10                   10            0.003384                  0.000338                             1.000000                          99.999994
+notrees-gt | et | stage 0 | 10 PCs
+  Relative RMSE: 11.0841% | R2: 0.71481 | Nodes: 2,127,460
+notrees-gt | xgb | stage 0 | 10 PCs
+  Relative RMSE: 9.5488% | R2: 0.78835 | Nodes: 3,932,594
+notrees-gt | lgbm | stage 0 | 10 PCs
+  Relative RMSE: 9.6194% | R2: 0.78521 | Nodes: 229,050
+notrees-gt | et | stage 1 | 9 PCs
+  Relative RMSE: 11.0817% | R2: 0.71494 | Nodes: 2,237,664
+notrees-gt | xgb | stage 1 | 9 PCs
+  Relative RMSE: 9.5502% | R2: 0.78829 | Nodes: 4,022,000
+notrees-gt | lgbm | stage 1 | 9 PCs
+  Relative RMSE: 9.6822% | R2: 0.78239 | Nodes: 229,050
+notrees-gt | et | stage 2 | 8 PCs
+  Relative RMSE: 15.2557% | R2: 0.45975 | Nodes: 2,059,292
+notrees-gt | xgb | stage 2 | 8 PCs
+  Relative RMSE: 12.7140% | R2: 0.62478 | Nodes: 3,299,818
+notrees-gt | lgbm | stage 2 | 8 PCs
+  Relative RMSE: 13.0075% | R2: 0.60725 | Nodes: 229,050
+notrees-gt | et | stage 3 | 7 PCs
+  Relative RMSE: 15.4990% | R2: 0.44239 | Nodes: 1,909,984
+notrees-gt | xgb | stage 3 | 7 PCs
+  Relative RMSE: 12.8375% | R2: 0.61745 | Nodes: 3,305,260
+notrees-gt | lgbm | stage 3 | 7 PCs
+  Relative RMSE: 13.1147% | R2: 0.60075 | Nodes: 229,050
+notrees-gt | et | stage 4 | 6 PCs
+  Relative RMSE: 15.8628% | R2: 0.41590 | Nodes: 2,293,326
+notrees-gt | xgb | stage 4 | 6 PCs
+  Relative RMSE: 14.2161% | R2: 0.53088 | Nodes: 3,387,230
+notrees-gt | lgbm | stage 4 | 6 PCs
+  Relative RMSE: 14.2139% | R2: 0.53102 | Nodes: 229,050
+notrees-gt | et | stage 5 | 5 PCs
+  Relative RMSE: 16.6683% | R2: 0.35508 | Nodes: 2,285,358
+notrees-gt | xgb | stage 5 | 5 PCs
+  Relative RMSE: 14.6966% | R2: 0.49863 | Nodes: 3,249,308
+notrees-gt | lgbm | stage 5 | 5 PCs
+  Relative RMSE: 14.9548% | R2: 0.48086 | Nodes: 229,050
+notrees-gt | et | stage 6 | 4 PCs
+  Relative RMSE: 17.8619% | R2: 0.25941 | Nodes: 2,159,424
+notrees-gt | xgb | stage 6 | 4 PCs
+  Relative RMSE: 18.3430% | R2: 0.21897 | Nodes: 2,420,840
+notrees-gt | lgbm | stage 6 | 4 PCs
+  Relative RMSE: 18.4158% | R2: 0.21276 | Nodes: 229,050
+     Dataset Component  Components retained  Explained variance  Explained variance ratio  Cumulative explained variance ratio  Cumulative explained variance (%)
+trees-dl-aoi       PC1                    1            2.826998                  0.282699                             0.282699                          28.269872
+trees-dl-aoi       PC2                    2            1.204244                  0.120424                             0.403123                          40.312272
+trees-dl-aoi       PC3                    3            1.084839                  0.108484                             0.511606                          51.160624
+trees-dl-aoi       PC4                    4            1.037051                  0.103705                             0.615311                          61.531094
+trees-dl-aoi       PC5                    5            1.002547                  0.100254                             0.715565                          71.556522
+trees-dl-aoi       PC6                    6            0.995032                  0.099503                             0.815068                          81.506807
+trees-dl-aoi       PC7                    7            0.924451                  0.092445                             0.907513                          90.751284
+trees-dl-aoi       PC8                    8            0.912379                  0.091238                             0.998750                          99.875041
+trees-dl-aoi       PC9                    9            0.009671                  0.000967                             0.999718                          99.971755
+trees-dl-aoi      PC10                   10            0.002824                  0.000282                             1.000000                         100.000000
+trees-dl-aoi | et | stage 0 | 10 PCs
+^CTraceback (most recent call last):
+  File "/home/philipm/Desktop/ML-For-CV-Robustness/vibecoded-stuff/classicalML_pca_ablation.py", line 484, in <module>
+    main()
+  File "/home/philipm/Desktop/ML-For-CV-Robustness/vibecoded-stuff/classicalML_pca_ablation.py", line 376, in main
+    model.fit(train_inputs, train_labels)
+  File "/home/philipm/miniconda3/envs/hls4ml-tutorial/lib/python3.10/site-packages/sklearn/base.py", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "/home/philipm/miniconda3/envs/hls4ml-tutorial/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 486, in fit
+    trees = Parallel(
+  File "/home/philipm/miniconda3/envs/hls4ml-tutorial/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 82, in __call__
+    return super().__call__(iterable_with_config_and_warning_filters)
+  File "/home/philipm/miniconda3/envs/hls4ml-tutorial/lib/python3.10/site-packages/joblib/parallel.py", line 1986, in __call__
+    return output if self.return_generator else list(output)
+  File "/home/philipm/miniconda3/envs/hls4ml-tutorial/lib/python3.10/site-packages/joblib/parallel.py", line 1914, in _get_sequential_output
+    res = func(*args, **kwargs)
+  File "/home/philipm/miniconda3/envs/hls4ml-tutorial/lib/python3.10/site-packages/sklearn/utils/parallel.py", line 147, in __call__
+    return self.function(*args, **kwargs)
+  File "/home/philipm/miniconda3/envs/hls4ml-tutorial/lib/python3.10/site-packages/sklearn/ensemble/_forest.py", line 196, in _parallel_build_trees
+    tree._fit(
+  File "/home/philipm/miniconda3/envs/hls4ml-tutorial/lib/python3.10/site-packages/sklearn/tree/_classes.py", line 472, in _fit
+    builder.build(self.tree_, X, y, sample_weight, missing_values_in_feature_mask)
+KeyboardInterrupt
+
+(hls4ml-tutorial) philipm@PosedgeCLK:~/Desktop/ML-For-CV-Robustness/vibecoded-stuff$ cd ..
+(hls4ml-tutorial) philipm@PosedgeCLK:~/Desktop/ML-For-CV-Robustness$ cd ..
+(hls4ml-tutorial) philipm@PosedgeCLK:~/Desktop$ ls
+ best_xgb.json                    gridSeachRF2nd-sepcs.png           shadowsBenchmark.ipynb
+ classicalML.ipynb                images-ths                         thesis
+ corrected-datasets-folder        lgbm-importance-notrees-dl.csv     Thesis-Report
+ Datastats-notrees.ipynb          lgbm-importance-trees-dl-aoi.csv   trance.txt
+'Diamond 2'                       ML-For-CV-Robustness              'Vitis HLS 2024.1.desktop'
+ et-importance-notrees-dl.csv     model_complexity_azimuth.csv      'Vivado 2024.1.desktop'
+ et-importance-trees-dl-aoi.csv   model_complexity_vanilla.csv       xgb-importance-notrees-dl.csv
+ gridSeachRF2nd.png               pca_results                        xgb-importance-trees-dl-aoi.csv
+(hls4ml-tutorial) philipm@PosedgeCLK:~/Desktop$
 
 # Hard-Gated Mixture of Experts for Shadows Handling
 

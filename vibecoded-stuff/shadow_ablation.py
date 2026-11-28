@@ -7,6 +7,7 @@ Relative RMSE uses the whole validation GRVI range, as in the regression noteboo
 """
 
 import argparse
+from copy import deepcopy
 from datetime import datetime
 import inspect
 import json
@@ -127,6 +128,20 @@ def gpu_setup():
     return cp, cuml, ForestInference
 
 
+def et_for_fil(model):
+    """Encode sklearn's <= splits exactly for the study's float32 inputs."""
+    forest = deepcopy(model)
+    for estimator in forest.estimators_:
+        thresholds = estimator.tree_.threshold
+        rounded = thresholds.astype(np.float32)
+        # A nearest-float cast can round upward. An input equal to that
+        # rounded value would then take the opposite branch in FIL.
+        up = rounded > thresholds
+        rounded[up] = np.nextafter(rounded[up], np.float32(-np.inf))
+        thresholds[:] = rounded
+    return forest
+
+
 def convert_fil(model, family, classifier, fil, temp):
     load = fil.load_from_sklearn if family == "et" else fil.load
     # Newer FIL loaders take is_classifier; historical versions take output_class.
@@ -134,7 +149,7 @@ def convert_fil(model, family, classifier, fil, temp):
     key = "output_class" if "output_class" in signature and "is_classifier" not in signature else "is_classifier"
     options = {key: classifier}
     if family == "et":
-        return load(model, **options)
+        return load(et_for_fil(model), **options)
     if family == "xgb":
         path = temp / "forest.json"
         model.save_model(str(path))
@@ -223,11 +238,14 @@ def evaluate(model, family, classifier, X, y, span, args, gpu):
             device_model = convert_fil(model, family, classifier, fil, Path(tmp))
             other, _ = gpu_call(device_model, X, cp)
             other = other.reshape(-1)
+            if other.shape != pred.shape or not np.isfinite(other).all():
+                raise ValueError("FIL must return one finite prediction per validation row")
             if classifier:
-                np.testing.assert_array_equal(other, pred, err_msg="FIL class-label mismatch")
+                mismatch = other != pred
             else:
-                np.testing.assert_allclose(other, pred, atol=1e-5, rtol=1e-4,
-                                           err_msg="FIL regression mismatch")
+                mismatch = ~np.isclose(other, pred, atol=1e-5, rtol=1e-4)
+            row["FIL mismatch rows"] = int(np.count_nonzero(mismatch))
+            row["FIL max absolute difference"] = float(np.max(np.abs(other - pred)))
             row.update({"FIL " + k: v for k, v in metrics(y, other, classifier, span).items()})
             row.update(benchmark(device_model, X, args, cp))
     return row

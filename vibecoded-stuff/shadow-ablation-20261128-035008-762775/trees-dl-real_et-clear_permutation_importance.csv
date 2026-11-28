@@ -1,0 +1,11 @@
+Dataset,Model,feature,importance,std,scoring,n_repeats,n_samples,rank
+trees-dl-real,et-clear,camPitch,0.017999721707276733,6.796636559091393e-05,neg_root_mean_squared_error,10,25930,1
+trees-dl-real,et-clear,camYaw,0.015217085312776223,8.292443551393715e-05,neg_root_mean_squared_error,10,25930,2
+trees-dl-real,et-clear,grviIn,0.006132040580798929,5.282682829530506e-05,neg_root_mean_squared_error,10,25930,3
+trees-dl-real,et-clear,blockIdx,0.005646406254484602,5.953110236924771e-05,neg_root_mean_squared_error,10,25930,4
+trees-dl-real,et-clear,meanRefG,0.00485355631322666,6.623049648401562e-05,neg_root_mean_squared_error,10,25930,5
+trees-dl-real,et-clear,meanRefR,0.004704889135662809,6.0518957989432796e-05,neg_root_mean_squared_error,10,25930,6
+trees-dl-real,et-clear,sunYaw,0.001840102093755323,1.95694248316014e-05,neg_root_mean_squared_error,10,25930,7
+trees-dl-real,et-clear,sunPitch,0.0014572925004928542,2.1312616803205244e-05,neg_root_mean_squared_error,10,25930,8
+trees-dl-real,et-clear,illumG,0.0013761987662138236,1.525247309188712e-05,neg_root_mean_squared_error,10,25930,9
+trees-dl-real,et-clear,illumR,0.001324723287513586,1.4709772026273145e-05,neg_root_mean_squared_error,10,25930,10

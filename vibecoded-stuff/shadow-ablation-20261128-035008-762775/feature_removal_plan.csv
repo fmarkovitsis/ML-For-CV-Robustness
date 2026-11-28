@@ -1,0 +1,19 @@
+Dataset,Model,Stage 1,Stage 2,Stage 3,Stage 4,Stage 5,Stage 6
+trees-dl-real,et-classifier,grviIn,sunYaw,illumR,camYaw,illumG,camPitch
+trees-dl-real,et-clear,illumR,illumG,sunPitch,sunYaw,meanRefR,meanRefG
+trees-dl-real,et-shadows,illumG,illumR,meanRefR,meanRefG,sunPitch,grviIn
+trees-dl-real,lgbm-classifier,grviIn,sunYaw,camYaw,meanRefG,illumR,sunPitch
+trees-dl-real,lgbm-clear,sunYaw,illumG,sunPitch,blockIdx,illumR,camYaw
+trees-dl-real,lgbm-shadows,illumG,sunYaw,illumR,sunPitch,camYaw,blockIdx
+trees-dl-real,xgb-classifier,grviIn,sunYaw,illumR,camYaw,meanRefG,blockIdx
+trees-dl-real,xgb-clear,sunYaw,illumG,sunPitch,blockIdx,illumR,camYaw
+trees-dl-real,xgb-shadows,illumG,sunYaw,sunPitch,camYaw,illumR,blockIdx
+trees-gt-real,et-classifier,grviIn,sunYaw,illumR,camYaw,illumG,camPitch
+trees-gt-real,et-clear,illumG,sunPitch,illumR,sunYaw,grviIn,blockIdx
+trees-gt-real,et-shadows,illumR,illumG,meanRefR,meanRefG,sunPitch,grviIn
+trees-gt-real,lgbm-classifier,grviIn,sunYaw,camYaw,meanRefG,illumR,sunPitch
+trees-gt-real,lgbm-clear,illumG,sunYaw,sunPitch,blockIdx,illumR,grviIn
+trees-gt-real,lgbm-shadows,illumG,illumR,sunYaw,sunPitch,grviIn,camYaw
+trees-gt-real,xgb-classifier,grviIn,sunYaw,illumR,camYaw,meanRefG,blockIdx
+trees-gt-real,xgb-clear,sunYaw,illumG,sunPitch,blockIdx,illumR,camYaw
+trees-gt-real,xgb-shadows,illumG,sunYaw,illumR,sunPitch,meanRefR,camYaw

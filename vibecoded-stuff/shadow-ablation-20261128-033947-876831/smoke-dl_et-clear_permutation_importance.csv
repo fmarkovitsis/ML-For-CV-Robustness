@@ -1,0 +1,11 @@
+Dataset,Model,feature,importance,std,scoring,n_repeats,n_samples,rank
+smoke-dl,et-clear,meanRefR,1.4349320720135084,0.06055427164190508,neg_root_mean_squared_error,2,26,1
+smoke-dl,et-clear,camYaw,0.0033784483837684537,0.006715969999138469,neg_root_mean_squared_error,2,26,2
+smoke-dl,et-clear,camPitch,0.0014250536780644751,0.001000869129331422,neg_root_mean_squared_error,2,26,3
+smoke-dl,et-clear,grviIn,0.0,0.0,neg_root_mean_squared_error,2,26,4
+smoke-dl,et-clear,meanRefG,-0.00040133047439334935,0.0003294617938065375,neg_root_mean_squared_error,2,26,5
+smoke-dl,et-clear,blockIdx,-0.0007299368502563242,3.6194602647254825e-05,neg_root_mean_squared_error,2,26,6
+smoke-dl,et-clear,illumG,-0.004741910360703608,6.057311738323634e-05,neg_root_mean_squared_error,2,26,7
+smoke-dl,et-clear,illumR,-0.007194191529084182,0.003752821261373912,neg_root_mean_squared_error,2,26,8
+smoke-dl,et-clear,sunYaw,-0.014976172960390721,0.005935524379473228,neg_root_mean_squared_error,2,26,9
+smoke-dl,et-clear,sunPitch,-0.02176995349249479,0.003283685354035351,neg_root_mean_squared_error,2,26,10

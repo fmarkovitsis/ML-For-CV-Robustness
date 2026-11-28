@@ -1,0 +1,11 @@
+Dataset,Model,feature,importance,std,scoring,n_repeats,n_samples,rank
+smoke-gt,et-classifier,illumG,0.25,0.025000000000000022,accuracy,2,40,1
+smoke-gt,et-classifier,sunYaw,0.14999999999999997,0.04999999999999999,accuracy,2,40,2
+smoke-gt,et-classifier,sunPitch,0.050000000000000044,0.0,accuracy,2,40,3
+smoke-gt,et-classifier,meanRefR,0.025000000000000022,0.0,accuracy,2,40,4
+smoke-gt,et-classifier,camPitch,0.012500000000000011,0.012500000000000011,accuracy,2,40,5
+smoke-gt,et-classifier,camYaw,0.012500000000000011,0.012500000000000011,accuracy,2,40,6
+smoke-gt,et-classifier,blockIdx,0.0,0.0,accuracy,2,40,7
+smoke-gt,et-classifier,grviIn,0.0,0.0,accuracy,2,40,8
+smoke-gt,et-classifier,illumR,0.0,0.0,accuracy,2,40,9
+smoke-gt,et-classifier,meanRefG,-0.012500000000000011,0.012500000000000011,accuracy,2,40,10

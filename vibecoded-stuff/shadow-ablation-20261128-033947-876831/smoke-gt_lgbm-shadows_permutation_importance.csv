@@ -1,0 +1,11 @@
+Dataset,Model,feature,importance,std,scoring,n_repeats,n_samples,rank
+smoke-gt,lgbm-shadows,grviIn,0.12845259091115202,0.007913021565171152,neg_root_mean_squared_error,2,15,1
+smoke-gt,lgbm-shadows,meanRefG,0.017464378425090465,0.003097158112801479,neg_root_mean_squared_error,2,15,2
+smoke-gt,lgbm-shadows,camPitch,0.013774852349755118,0.010557212580518727,neg_root_mean_squared_error,2,15,3
+smoke-gt,lgbm-shadows,meanRefR,0.004130170358618512,0.003505251964593503,neg_root_mean_squared_error,2,15,4
+smoke-gt,lgbm-shadows,illumR,0.0018422074485898166,0.002720375087271354,neg_root_mean_squared_error,2,15,5
+smoke-gt,lgbm-shadows,blockIdx,0.0,0.0,neg_root_mean_squared_error,2,15,6
+smoke-gt,lgbm-shadows,camYaw,0.0,0.0,neg_root_mean_squared_error,2,15,7
+smoke-gt,lgbm-shadows,illumG,0.0,0.0,neg_root_mean_squared_error,2,15,8
+smoke-gt,lgbm-shadows,sunPitch,-0.0065037376620034615,0.0013493300226363192,neg_root_mean_squared_error,2,15,9
+smoke-gt,lgbm-shadows,sunYaw,-0.01992974920002899,0.0040381211218267765,neg_root_mean_squared_error,2,15,10

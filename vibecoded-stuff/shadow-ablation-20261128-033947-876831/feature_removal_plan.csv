@@ -1,0 +1,19 @@
+Dataset,Model,Stage 1,Stage 2,Stage 3,Stage 4,Stage 5,Stage 6
+smoke-dl,et-classifier,sunPitch,meanRefG,illumR,grviIn,camYaw,camPitch
+smoke-dl,et-clear,sunPitch,sunYaw,illumR,illumG,blockIdx,meanRefG
+smoke-dl,et-shadows,meanRefR,camYaw,meanRefG,illumR,camPitch,sunPitch
+smoke-dl,lgbm-classifier,camYaw,blockIdx,camPitch,sunPitch,meanRefR,grviIn
+smoke-dl,lgbm-clear,blockIdx,sunYaw,meanRefG,illumG,grviIn,illumR
+smoke-dl,lgbm-shadows,meanRefR,meanRefG,camPitch,sunYaw,sunPitch,illumG
+smoke-dl,xgb-classifier,sunPitch,meanRefR,meanRefG,illumR,grviIn,camYaw
+smoke-dl,xgb-clear,sunYaw,illumR,illumG,grviIn,camPitch,blockIdx
+smoke-dl,xgb-shadows,illumR,sunYaw,sunPitch,meanRefR,meanRefG,illumG
+smoke-gt,et-classifier,meanRefG,illumR,grviIn,blockIdx,camYaw,camPitch
+smoke-gt,et-clear,camYaw,camPitch,sunPitch,grviIn,blockIdx,sunYaw
+smoke-gt,et-shadows,sunYaw,meanRefG,sunPitch,illumR,camPitch,meanRefR
+smoke-gt,lgbm-classifier,illumR,blockIdx,sunPitch,grviIn,camPitch,meanRefR
+smoke-gt,lgbm-clear,sunPitch,camYaw,illumR,blockIdx,meanRefG,illumG
+smoke-gt,lgbm-shadows,sunYaw,sunPitch,illumG,camYaw,blockIdx,illumR
+smoke-gt,xgb-classifier,sunPitch,meanRefR,meanRefG,illumR,grviIn,camYaw
+smoke-gt,xgb-clear,camYaw,sunYaw,sunPitch,meanRefG,illumR,illumG
+smoke-gt,xgb-shadows,sunYaw,sunPitch,meanRefR,meanRefG,illumR,illumG

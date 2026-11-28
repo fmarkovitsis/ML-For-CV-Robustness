@@ -1,0 +1,11 @@
+Dataset,Model,feature,importance,std,scoring,n_repeats,n_samples,rank
+smoke-dl,xgb-clear,meanRefR,0.15579068660736084,0.013333559036254883,neg_root_mean_squared_error,2,26,1
+smoke-dl,xgb-clear,camYaw,0.00010007619857788086,1.996755599975586e-05,neg_root_mean_squared_error,2,26,2
+smoke-dl,xgb-clear,meanRefG,3.5762786865234375e-06,0.0,neg_root_mean_squared_error,2,26,3
+smoke-dl,xgb-clear,sunPitch,3.3974647521972656e-06,3.3974647521972656e-06,neg_root_mean_squared_error,2,26,4
+smoke-dl,xgb-clear,blockIdx,0.0,0.0,neg_root_mean_squared_error,2,26,5
+smoke-dl,xgb-clear,camPitch,0.0,0.0,neg_root_mean_squared_error,2,26,6
+smoke-dl,xgb-clear,grviIn,0.0,0.0,neg_root_mean_squared_error,2,26,7
+smoke-dl,xgb-clear,illumG,0.0,0.0,neg_root_mean_squared_error,2,26,8
+smoke-dl,xgb-clear,illumR,0.0,0.0,neg_root_mean_squared_error,2,26,9
+smoke-dl,xgb-clear,sunYaw,0.0,0.0,neg_root_mean_squared_error,2,26,10

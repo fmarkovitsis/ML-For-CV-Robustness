@@ -1,0 +1,11 @@
+Dataset,Model,feature,importance,std,scoring,n_repeats,n_samples,rank
+trees-dl-real,xgb-classifier,meanRefR,0.20340307840307834,0.001293178090110741,accuracy,10,33264,1
+trees-dl-real,xgb-classifier,illumG,0.1579214766714766,0.001803373477239289,accuracy,10,33264,2
+trees-dl-real,xgb-classifier,camPitch,0.1034632034632034,0.0013791593183562698,accuracy,10,33264,3
+trees-dl-real,xgb-classifier,sunPitch,0.09283609908609905,0.001475298562289121,accuracy,10,33264,4
+trees-dl-real,xgb-classifier,blockIdx,0.08560305435305429,0.0011876982385366727,accuracy,10,33264,5
+trees-dl-real,xgb-classifier,meanRefG,0.04806397306397302,0.0009717965685529036,accuracy,10,33264,6
+trees-dl-real,xgb-classifier,camYaw,0.04257756132756126,0.0010624499630778083,accuracy,10,33264,7
+trees-dl-real,xgb-classifier,illumR,0.03443963443963438,0.001045311823412046,accuracy,10,33264,8
+trees-dl-real,xgb-classifier,sunYaw,0.03241943241943237,0.0009862342771256726,accuracy,10,33264,9
+trees-dl-real,xgb-classifier,grviIn,0.02141053391053387,0.0006959719192230969,accuracy,10,33264,10

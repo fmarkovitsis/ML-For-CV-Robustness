@@ -10,15 +10,19 @@
 - [ ] present the file storing architecture at page 61, along with GRVI and Ground truth finding architecture
 - [x] generally add the marked features in 6
 - [ ] say the dataset creation better, i guess?
-- [ ] examine page 68 better
+- [ ] examine pages around p. 68 better
 - [ ] fix phrasing in 6.2.1, along with the examined datasets
 - [x] on 6.2.3 you have found the range, just slap it back there or something. mention the values post clustering and say that they are post clustering
 - [x] also, back on dataset creation, add the additional models decided to be part of all this
 - [ ] god save chapter 7
 - [ ] fix the "i selected tabular data as that is know to perform well for the selected architectures" part. the other way around happened
 - [ ] currently, i am only mentioning the factors that affect execution time on cpu and gpu. i should probably mention where time is spent:
-	- x time on executio
+	- x time on execution
 	- y time on data transfers
 - [ ] either mention in the dataset/model testing part the performance of the models in the shadows, or mention somewhere that, in the "shadows" section, there will be a comprehensive review of them. this is important to mention, because in many cases, combined datasets have greater success rate than notrees
 - [ ] probably add what does rmse, mse and r2 mean in the ml chap
-- [ ] explain why notrees-dl was selected as baseline
+- [x] explain why notrees-dl was selected as baseline
+- [ ] explain a bit better pca in chapter 6
+- [ ] explain a bit better the impact of shadows in both aoi and real in chapter 6
+- [ ] add front-back section in chapter 5
+- [ ] for the aoi datasets, add % rmse for clear and shadows

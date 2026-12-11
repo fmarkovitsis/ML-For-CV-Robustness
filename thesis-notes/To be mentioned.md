@@ -33,24 +33,24 @@ List of stuff that I need to remember mentioning in the survey:
 	- camPitch technically remains the same. it has a small jittering but, it shoudlnt affect anything anyways
 	- what is sunPitch anyways
 - [x] Standard scaling can be included at the feature engineering part, along removing columns etc
-- [ ] running the captum thing for notrees: 
+- [x] running the captum thing for notrees: 
 	- Sunroll and camRoll are useless
 	- surprisingly, cam Pitch affects the model more than cam Yaw. this is weird because camYaw is relevant to how the camera is positioned relatively to the sun. camera pitch shouldnt influence the model though
 	- sunPitch also seems to influence the model by a lot while i dont thinnk it should. ill try to remove it
 	- surprisingly low are: red illuminance, which is a lot lower than green illuminance, sunYaw, which again has to do with the relative position of the sun to the camera
-- [ ] as expected, removing sun roll + cam roll did nothing
-- [ ] removing sunPitch did result in a tiny 0.5% accuracy loss - that could even be attributed to bad initialization, but if it is about optimizing the model, sure?
-- [ ] removing camPitch does actually hurt the accuracy by like 0.1 or 0.2
-- [ ] removing camYaw had exactly the same effect
-- [ ] this is probably good though? like, at least we get to see that the model is robust to the relative position of sun and camera?
-- [ ] removing everything camera related and sun pitch and roll results in a 1.5% loss of accuracy which is not terrible
-- [ ] removing everything sun related and cameraroll had just a 0.4  at worst? what are we even doing here
-- [ ] removing everything sun and camera related results in nearly 2.3% drop of accuracy
-- [ ] removing everything above and block index finally broke it, with a 3.825% drop in accuracy
-- [ ] this makes sense, since removing blockIdx on its own caused the accuracy to drop to 4.714%
+- [x] as expected, removing sun roll + cam roll did nothing
+- [x] removing sunPitch did result in a tiny 0.5% accuracy loss - that could even be attributed to bad initialization, but if it is about optimizing the model, sure?
+- [x] removing camPitch does actually hurt the accuracy by like 0.1 or 0.2
+- [x] removing camYaw had exactly the same effect
+- [x] this is probably good though? like, at least we get to see that the model is robust to the relative position of sun and camera?
+- [x] removing everything camera related and sun pitch and roll results in a 1.5% loss of accuracy which is not terrible
+- [x] removing everything sun related and cameraroll had just a 0.4  at worst? what are we even doing here
+- [x] removing everything sun and camera related results in nearly 2.3% drop of accuracy
+- [x] removing everything above and block index finally broke it, with a 3.825% drop in accuracy
+- [x] this makes sense, since removing blockIdx on its own caused the accuracy to drop to 4.714%
 - [x] final decision: 2 models, normal and light. normal just removes the rolls, light removes everything sun and camera related
 - [x] TensorRT was setup and ready
-- [ ] tried random forests. currently sitting at 5.01% relative error on no trees. most influential hyper parameter seems to be n_features, which must remain at 1. the second is max depth. n bins affects a bit, but when sitting at 64 tis fine, no major problems. best model has 256. n_trees is not doing much. also, its funny how standard scaling doesnt do anything for this one lol
+- [x] tried random forests. currently sitting at 5.01% relative error on no trees. most influential hyper parameter seems to be n_features, which must remain at 1. the second is max depth. n bins affects a bit, but when sitting at 64 tis fine, no major problems. best model has 256. n_trees is not doing much. also, its funny how standard scaling doesnt do anything for this one lol
 - [x] best achieved for rf (no trees, trees, notreesGT, treesGT):
 	- 4.59%
 	- 5.13%
@@ -81,11 +81,11 @@ List of stuff that I need to remember mentioning in the survey:
 	- 7.37%
 	- 10.81%
 	- 14.42%
-- [ ] in classical ml methods for the azimuth-notrees dataset:
+- [x] in classical ml methods for the azimuth-notrees dataset:
 	- RF = 4.795%
 	- ET = 5.465%
 	- XGB = 4.11%
-- [ ] for the 3 other datasets, as mentioned above:
+- [x] for the 3 other datasets, as mentioned above:
 	- RF: 5.55% - 12.26% - 12.06%
 	- ET: 8% - 12.23% - 13.16%
 	- XGB: 4.7% - 10.89% - 9.94%
@@ -93,7 +93,7 @@ List of stuff that I need to remember mentioning in the survey:
 	- labels using avg(GRVI) and (avgG-avgR)/(avgG + avgR)
 	- the same comparison in the input data
 	- using instances where the soil is visible and instances where it was removed
-- [ ] final resulting datasets, in the pre processing chapter:
+- [x] final resulting datasets, in the pre processing chapter:
 	- not too overly engineered features
 		1. notrees - dl
 		2. notrees - gt

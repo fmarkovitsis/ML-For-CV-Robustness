@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ML chap.md",
+                "file": "To be mentioned.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ML chap"
+              "title": "To be mentioned"
             }
           }
         ]
@@ -187,14 +187,14 @@
   },
   "active": "9ebdb6004c6d2b35",
   "lastOpenFiles": [
-    "Temp stuff to be fixed on thesis.md",
-    "ML chap.md",
-    "To be mentioned.md",
-    "thesis review disclaimers.md",
-    "DP and FE chap.md",
     "thesis-azim-solved.md",
-    "shadows.md",
+    "thesis review disclaimers.md",
+    "Temp stuff to be fixed on thesis.md",
     "Questions.md",
+    "ML chap.md",
+    "shadows.md",
+    "To be mentioned.md",
+    "DP and FE chap.md",
     "images/Pasted image 20261023135025.png",
     "images",
     "Welcome.md"
